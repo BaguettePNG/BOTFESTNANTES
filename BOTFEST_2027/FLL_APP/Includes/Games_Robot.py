@@ -1,4 +1,4 @@
-from Parameter import db
+from Includes.Parameter import db
 
 class JeuxDuRobot(db.Model):
     id = db.Column(db.Integer, primary_key=True)
