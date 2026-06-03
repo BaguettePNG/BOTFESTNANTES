@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Communication</title>
+	<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+	<div class="header">
+		<img src="{{ url_for('static', filename='Images_Accueil/LogoBFN.png') }}" alt="Logo BotFest Nantes">
+		<h1>BotFest Nantes</h1>
+		<details class="header-menu">
+			<summary>Pages</summary>
+			<nav class="header-menu-nav" aria-label="Pages du site">
+				<a href="{{ url_for('Accueil') }}">Accueil</a>
+				<a href="{{ url_for('BotFestNantes2027') }}">BotFest Nantes 2027</a>
+                <a href="{{ url_for('FinalNational') }}">Final National FLL</a>
+                <a href="{{ url_for('FinalInternationale') }}">Final Internationale FLL</a>
+                <a href="{{ url_for('Communication') }}">Communication</a>
+				<a href="{{ url_for('Contact') }}">Contact</a>
+			</nav>
+		</details>
+  	</div>
+
+	<div class="content-years">
+		<h2>Final Internationale 2027</h2>
+        <h3>First Lego League Challenge</h3>
+        <h4>1,2,3 Juillet 2027 - Palais des congrès La Baule</h4>
+    </div>
+
+	<div class="content">
+        <h2>A Propos</h2>
+		<p>La FIRST LEGO League (FLL) est une compétition internationale de robotique éducative qui vise à inspirer les jeunes à s'intéresser aux sciences, à la technologie, à l'ingénierie et aux mathématiques (STEM). Chaque année, des équipes de jeunes âgés de 9 à 16 ans conçoivent, construisent et programment des robots LEGO pour relever des défis spécifiques liés à un thème annuel. La FLL encourage la créativité, le travail d'équipe et la résolution de problèmes tout en offrant une expérience d'apprentissage pratique et amusante.</p>
+	
+		<p>La finale Internationale de la FIRST LEGO League en France se déroulera cette année au Palais des congrès de La Baule, où les meilleures équipes du monde se réunissent pour présenter leurs projets. C'est un événement majeur qui célèbre l'innovation, la collaboration et l'excellence dans le domaine de la robotique éducative.</p>
+
+		<p>L'équipe du BotFest Nantes sera présente pour une organisation de l'évenement avec d'autre régions afin de proposer une expérience enrichissante aux participants.</p>
+	</div>
+
+	<div class="footer">
+		<p>&copy; 2019 - 2027 BotFest Nantes. Tous droits réservés.</p>
+	</div>
+
+</body>
+</html>

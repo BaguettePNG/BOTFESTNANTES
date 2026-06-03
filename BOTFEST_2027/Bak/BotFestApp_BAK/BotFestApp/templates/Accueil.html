@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<title>Accueil</title>
+	<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+	<div class="header">
+		<img src="{{ url_for('static', filename='Images_Accueil/LogoBFN.png') }}" alt="Logo BotFest Nantes">
+		<h1>BotFest Nantes</h1>
+		<details class="header-menu">
+			<summary>Pages</summary>
+			<nav class="header-menu-nav" aria-label="Pages du site">
+				<a href="{{ url_for('Accueil') }}">Accueil</a>
+				<a href="{{ url_for('BotFestNantes2027') }}">BotFest Nantes 2027</a>
+                <a href="{{ url_for('FinalNational') }}">Final National FLL</a>
+                <a href="{{ url_for('FinalInternationale') }}">Final Internationale FLL</a>
+                <a href="{{ url_for('Communication') }}">Communication</a>
+				<a href="{{ url_for('Contact') }}">Contact</a>
+			</nav>
+		</details>
+  	</div>
+
+	<div class="content-years">
+		<h2>LE FESTIVAL DE ROBOTIQUE</h2>
+		<h3>COMPÉTITIONS – ATELIERS – ANIMATIONS</h3>
+		<h3>École Polytech Nantes – 13 Février 2027</h3>
+		<h3>10h00 – 16h30</h3>
+		<h3>Entrée gratuite</h3>
+		<h3>Événement labellisé :</h3>
+		<div class="content-years-image">
+			<img src="{{ url_for('static', filename='Images_Accueil/Label.jpg') }}" alt="Label de l'événement BotFest Nantes">
+		</div>
+
+	</div>
+
+
+	<div class="content">
+		<h2>Qu’est-ce que le Bot Fest Nantes 2027 ?</h2>
+		<p>Le Bot Fest Nantes 2027 est un événement de robotique éducative qui rassemble des équipes autour de compétitions FLL, SumoBot et autres ateliers pour tous les âges. Il se déroule à Polytech Nantes avec des activités ludiques et pédagogiques.</p>
+
+		<h3>Quand et où se déroule l’événement ?</h3>
+		<p>Le Bot Fest Nantes 2027 aura lieu le 13 février 2027 à Polytech Nantes, Rue Christian Pauc, 44300 Nantes. L’accueil du public commence à 10h et ce termine à 16h30.</p>
+
+		<h3>Comment devenir bénévole pour le Bot Fest Nantes 2027 ?</h3>
+		<p>Pour participer en tant que bénévole, il suffit de remplir le formulaire en ligne disponible <a href="https://docs.google.com/forms/d/e/1FAIpQLSdpgc5jr61sGqNeuiH-Uyi4xaL5d1cJKQ04ijFwTBm2F6Czfw/closedform" target="_blank" rel="noopener noreferrer">ici</a>. Les bénévoles aident à l’organisation, à l’accueil des équipes et à la gestion des ateliers.</p>
+
+		<h3>Quels types de compétitions sont proposés ?</h3>
+		<p>L’événement propose plusieurs types de compétitions : FLL et la FTC,La SumoBot Nantes et des ateliers interactifs pour découvrir la robotique. Chaque activité permet de développer des compétences techniques et créatives.</p>
+
+		<h3>Comment nous contactés ?</h3>
+		<p>Par Mail : <a href="mailto:contact.air2@free.fr">contact.air2@free.fr</a></p>
+		<p>Linkedin : <a href="https://www.linkedin.com/showcase/botfestnantes/" target="_blank" rel="noopener noreferrer">https://www.linkedin.com/showcase/botfestnantes/</a></p>
+		<p>Instagram : <a href="https://www.instagram.com/botfestnantes/" target="_blank" rel="noopener noreferrer">https://www.instagram.com/botfestnantes/</a></p>
+	</div>
+
+
+
+
+
+	<div class="footer">
+		<p>&copy; 2019 - 2027 BotFest Nantes. Tous droits réservés.</p>
+	</div>
+
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Contact</title>
+	<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+	<div class="header">
+		<img src="{{ url_for('static', filename='Images_Accueil/LogoBFN.png') }}" alt="Logo BotFest Nantes">
+		<h1>BotFest Nantes</h1>
+		<details class="header-menu">
+			<summary>Pages</summary>
+			<nav class="header-menu-nav" aria-label="Pages du site">
+				<a href="{{ url_for('Accueil') }}">Accueil</a>
+				<a href="{{ url_for('BotFestNantes2027') }}">BotFest Nantes 2027</a>
+                <a href="{{ url_for('FinalNational') }}">Final National FLL</a>
+                <a href="{{ url_for('FinalInternationale') }}">Final Internationale FLL</a>
+                <a href="{{ url_for('Communication') }}">Communication</a>
+				<a href="{{ url_for('Contact') }}">Contact</a>
+			</nav>
+		</details>
+  	</div>
+
+	<div class="organizer-section">
+		<div class="organizer-visual" aria-hidden="true">
+			<span>AIR2</span>
+		</div>
+		<div class="organizer-content">
+			<p class="organizer-kicker">Association d'informatique et de robotique rezéenne</p>
+			<h2>Qui sommes-nous ?</h2>
+			<p><strong>AIR2</strong> est une association loi 1901 qui œuvre depuis plus de <strong>10 ans</strong> pour faire découvrir l'informatique et la robotique au grand public, notamment dans les quartiers prioritaires (QPV) du Château à Rezé et de la Halvêque à Nantes.</p>
+			<p>Elle organise des compétitions <strong>FIRST LEGO League</strong> depuis <strong>2019</strong>, prête du matériel pédagogique aux établissements scolaires et forme des animateurs à la robotique.</p>
+			<div class="organizer-links">
+				<a href="https://air2.org" target="_blank" rel="noopener noreferrer">air2.org</a>
+				<a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+				<a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+				<a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a>
+			</div>
+		</div>
+	</div>
+
+	<div class="contacts-section">
+		<div class="section-heading">
+			<h2>Contacts</h2>
+		</div>
+
+		<div class="contacts-grid">
+			<div class="contact-card">
+				<p class="contact-label">Contact presse</p>
+				<h3>Titouan Leconte</h3>
+				<ul class="contact-list">
+					<li>📞 <a href="tel:+33648106722">06 48 10 67 22</a></li>
+					<li>✉️ <a href="mailto:titouanleconte44@gmail.com">titouanleconte44@gmail.com</a></li>
+					<li>in <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+				</ul>
+			</div>
+
+			<div class="contact-card">
+				<p class="contact-label">Contact institutionnel</p>
+				<h3>Didier Herbreteau</h3>
+				<ul class="contact-list">	
+					<li>📞 <a href="tel:+33683232083">06 83 23 20 83</a></li>
+					<li>✉️ <a href="mailto:didier.herbreteau@gmail.com">didier.herbreteau@gmail.com</a></li>
+					<li>in <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+				</ul>
+			</div>
+
+			<div class="contact-card">
+				<p class="contact-label">Site & réseaux</p>
+				<h3>Bot Fest Nantes</h3>
+				<ul class="contact-list">
+					<li>🌐 <a href="https://botfestnantes.fr" target="_blank" rel="noopener noreferrer">botfestnantes.fr</a></li>
+					<li>📷 <a href="https://www.instagram.com/botfestnantes" target="_blank" rel="noopener noreferrer">@botfestnantes</a></li>
+					<li>in <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+					<li>🎥 <a href="https://www.twitch.tv/botfestnantes" target="_blank" rel="noopener noreferrer">twitch.tv/botfestnantes</a></li>
+				</ul>
+			</div>
+		</div>
+	</div>
+
+	<div class="footer">
+		<p>&copy; 2019 - 2027 BotFest Nantes. Tous droits réservés.</p>
+	</div>
+</body>
+</html>

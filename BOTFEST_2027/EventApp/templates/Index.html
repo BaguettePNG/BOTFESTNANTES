@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+
+{% block title %}Index{% endblock %}
+{% block header_logo %}{{ url_for('static', filename='Images_Accueil/LogoAIR2.png') }}{% endblock %}
+{% block header_title %}Logiciel Event - AIR2{% endblock %}
+
+{% block content %}
+
+<div class="resources-section">
+	<div class="section-heading">
+		<h2>Ressources</h2>
+	</div>
+
+	<div class="resources-grid">
+		<div class="resource-card">
+			<h3>BotFest Nantes 2027</h3>
+			<p>Polytech Nantes - 13 Fevrier 2027</p>
+			<a class="resource-button" href="{{ url_for('EventMain', event_name='botfestnantes2027') }}">Ouvrir</a>
+		</div>
+
+		<div class="resource-card resource-card-outline">
+			<h3>National FLL 2027</h3>
+			<p>Futuroscope - 26,27,28 Mars 2027</p>
+			<a class="resource-button" href="{{ url_for('EventMain', event_name='nationalfll2027') }}">Ouvrir</a>
+		</div>
+
+		<div class="resource-card">
+			<h3>International FLL 2027</h3>
+			<p>La Baule - 1,2,3 Juillet 2027</p>
+			<a class="resource-button" href="{{ url_for('EventMain', event_name='internationalfll2027') }}">Ouvrir</a>
+		</div>
+	</div>
+</div>
+
+{% endblock %}

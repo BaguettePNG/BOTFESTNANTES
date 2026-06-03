@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>BotFest Nantes 2027</title>
+	<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+	<div class="header">
+		<img src="{{ url_for('static', filename='Images_Accueil/LogoBFN.png') }}" alt="Logo BotFest Nantes">
+		<h1>BotFest Nantes</h1>
+		<details class="header-menu">
+			<summary>Pages</summary>
+			<nav class="header-menu-nav" aria-label="Pages du site">
+				<a href="{{ url_for('Accueil') }}">Accueil</a>
+				<a href="{{ url_for('BotFestNantes2027') }}">BotFest Nantes 2027</a>
+                <a href="{{ url_for('FinalNational') }}">Final National FLL</a>
+                <a href="{{ url_for('FinalInternationale') }}">Final Internationale FLL</a>
+                <a href="{{ url_for('Communication') }}">Communication</a>
+				<a href="{{ url_for('Contact') }}">Contact</a>
+			</nav>
+		</details>
+  	</div>
+
+	<div class="content-years">
+		<h2>BotFest Nantes 2027</h2>
+        <h3>BOT FEST NANTES 2027</h3>
+        <h3>LE FESTIVAL DE ROBOTIQUE QUI CONNECTE TOUTES LES GÉNÉRATIONS</h3>
+        <h4>13 Février 2027 - Ecole Polytech Nantes - 10h-16h</h4>
+    </div>
+
+    <div class="content">
+        <h2>A Propos</h2>
+        <p>Le Bot Fest Nantes est un événement dédié à la robotique, à l’innovation technologique et à la découverte des sciences, ouvert à tous les publics. Lancé en 2021 par l’association AIR2, il fête cette année ses 6 ans et réunit chaque édition passionnés, professionnels, étudiants, familles et curieux afin de promouvoir la robotique sous toutes ses formes et pour tous les âges.</p>
+
+        <p>À travers une programmation riche et accessible, le Bot Fest Nantes propose des compétitions de robots, des ateliers pédagogiques, des démonstrations interactives et des espaces d’initiation pour les jeunes.</p>
+
+        <p>L’événement est labellisé Journée Nationale de l’Ingénieur 2027 par l’IESF.</p>
+    </div>
+
+	<div class="activities-section">
+		<div class="section-heading">
+			<h2>Les activités</h2>
+			<p>Programme de la journée</p>
+		</div>
+
+		<div class="activities-grid">
+			<div class="activity-card">
+				<span class="activity-time">10h - 16h30</span>
+				<h3>FIRST LEGO League - Finale Régionale Ouest 2027</h3>
+				<p>11-16 ans. Qualification pour la Finale Nationale au Futuroscope.</p>
+			</div>
+
+			<div class="activity-card">
+				<span class="activity-time">13h - 16h</span>
+				<h3>FIRST Tech Challenge</h3>
+				<p>15-18 ans. Final Nationale 2027.</p>
+			</div>
+
+			<div class="activity-card">
+				<span class="activity-time">11h - 16h30</span>
+				<h3>Construction d’une fresque en briques</h3>
+				<p>Thème écosystèmes de la planète, ouverte au public.</p>
+			</div>
+
+			<div class="activity-card">
+				<span class="activity-time">10h - 16h30</span>
+				<h3>Ateliers Devoxx4Kids</h3>
+				<p>8-12 ans. Découverte ludique de la programmation. Gratuit sur inscription.</p>
+			</div>
+
+			<div class="activity-card">
+				<span class="activity-time">10h30 - 12h30</span>
+				<h3>Concours SumoBot</h3>
+				<p>+16 ans. Mini robots autonomes en compétition.</p>
+			</div>
+
+			<div class="activity-card">
+				<span class="activity-time">10h - 16h30</span>
+				<h3>Stands &amp; Animations interactives</h3>
+				<p>Laser Battle, robots éducatifs, découvertes technologiques.</p>
+			</div>
+		</div>
+	</div>   
+
+	<div class="resources-section">
+		<div class="section-heading section-heading-light">
+			<h2>Ressources</h2>
+			<p>Visuels et documents à télécharger pour vos publications</p>
+		</div>
+
+		<div class="resources-grid">
+			<div class="resource-card">
+				<span class="resource-icon">🖼️</span>
+				<h3>Affiche officielle 2027</h3>
+				<p>Affiche principale à utiliser pour vos publications.</p>
+				<a class="resource-button" href="#">Télécharger</a>
+			</div>
+
+			<div class="resource-card resource-card-outline">
+				<span class="resource-icon">🎟️</span>
+				<h3>Inscription Devoxx4Kids</h3>
+				<p>Réserver une place aux ateliers de programmation (gratuit).</p>
+				<a class="resource-button resource-button-outline" href="https://www.eventbrite.fr/e/billets-atelier-devoxx4kids-1978488625739" target="_blank">S'inscrire</a>
+			</div>
+
+			<div class="resource-card">
+				<span class="resource-icon">🤝</span>
+				<h3>Inscription SumoBot</h3>
+				<p>Formulaire d'inscription au concours (+16 ans).</p>
+				<a class="resource-button" href="https://framaforms.org/inscription-au-sumobot-de-nantes-du-14-mars-2027-1697582672" target="_blank">S'inscrire</a>
+			</div>
+
+			<div class="resource-card">
+				<span class="resource-icon">📺</span>
+				<h3>Live Twitch</h3>
+				<p>L'événement sera diffusé en direct sur Twitch.</p>
+				<a class="resource-button resource-button-outline" href="https://www.twitch.tv/botfestnantes" target="_blank">Suivre le live</a>
+			</div>
+
+			<div class="resource-card">
+				<span class="resource-icon">🏆</span>
+				<h3>À propos de la FLL</h3>
+				<p>Informations sur la Finale Nationale FIRST LEGO League.</p>
+				<a class="resource-button" href="https://firstlegoleaguefrance.fr/la-finale-nationale/" target="_blank">En savoir plus</a>
+			</div>
+
+			<div class="resource-card resource-card-outline">
+				<span class="resource-icon">🤖</span>
+				<h3>À propos de la FTC</h3>
+				<p>Informations sur la FIRST Tech Challenge à Nantes.</p>
+				<a class="resource-button resource-button-outline" href="https://www.ledefirobotique.fr/nantes/">En savoir plus</a>
+			</div>
+		</div>
+	</div>
+
+    
+
+    <div class="footer">
+		<p>&copy; 2019 - 2027 BotFest Nantes. Tous droits réservés.</p>
+	</div>
+</body>
+</html>

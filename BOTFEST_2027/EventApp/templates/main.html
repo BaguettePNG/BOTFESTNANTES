@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+
+{% block title %}{{ event.title }}{% endblock %}
+{% block header_logo %}{{ url_for('static', filename=event.logo) }}{% endblock %}
+{% block header_title %}{{ event.header_title }}{% endblock %}
+
+{% block content %}
+
+<div class="main-page">
+	<section class="main-access-card">
+		<p class="main-kicker">Acces protege</p>
+		<h2>{{ event.title }}</h2>
+		<p class="main-intro">Entrez le mot de passe pour ouvrir les espaces de selection.</p>
+
+		<form class="main-access-form" method="post">
+			<label for="password">Mot de passe</label>
+			<div class="main-access-row">
+				<input id="password" name="password" type="password" autocomplete="current-password" placeholder="Saisir le mot de passe">
+				<button type="submit" class="main-access-button">Verifier</button>
+			</div>
+		</form>
+
+		{% if error_message %}
+		<p class="main-error">{{ error_message }}</p>
+		{% endif %}
+	</section>
+
+	{% if password_valid %}
+	<section class="main-selection-card">
+		<div class="section-heading">
+			<h2>Selection des sections</h2>
+		</div>
+
+		<div class="main-section-grid">
+			{% for section in sections %}
+			<a class="resource-card main-section-card" href="{% if section.slug|lower == 'fll' %}{{ url_for('home') }}{% else %}#{{ section.slug }}{% endif %}">
+				<span class="main-section-badge">{{ section.accent }}</span>
+				<h3>{{ section.title }}</h3>
+				<p>{{ section.description }}</p>
+				<span class="resource-button">Choisir</span>
+			</a>
+			{% endfor %}
+		</div>
+	</section>
+	{% endif %}
+</div>
+
+{% endblock %}

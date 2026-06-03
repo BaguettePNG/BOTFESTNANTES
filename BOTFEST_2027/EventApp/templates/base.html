@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>{% block title %}BotFest Nantes{% endblock %}</title>
+	<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+	{% block head_extra %}{% endblock %}
+</head>
+<body{% block body_attrs %}{% endblock %}>
+	<div class="header">
+		<img src="{% block header_logo %}{{ url_for('static', filename='Images_Accueil/LogoBFN.png') }}{% endblock %}" alt="{% block header_logo_alt %}Logo BotFest Nantes{% endblock %}">
+		<h1>{% block header_title %}BotFest Nantes{% endblock %}</h1>
+		{% set lang = current_lang|default('fr') %}
+		<form class="header-language-form" onsubmit="return false;">
+			<select class="header-language-select" id="language-select" aria-label="Langue">
+				<option value="fr" {% if lang == 'fr' %}selected{% endif %}>Français</option>
+				<option value="en" {% if lang == 'en' %}selected{% endif %}>English</option>
+				<option value="es" {% if lang == 'es' %}selected{% endif %}>Español</option>
+				<option value="de" {% if lang == 'de' %}selected{% endif %}>Deutsch</option>
+				<option value="pt" {% if lang == 'pt' %}selected{% endif %}>Português</option>
+			</select>
+		</form>
+	</div>
+
+	{% block content %}{% endblock %}
+
+	{% if not hide_footer %}
+	<div class="footer">
+		<p>&copy; 2019 - 2027 AIR2. Tous droits réservés.</p>
+	</div>
+	{% endif %}
+
+	<div id="google_translate_element" class="visually-hidden"></div>
+	<script>
+		function googleTranslateElementInit() {
+			new google.translate.TranslateElement({
+				pageLanguage: 'fr',
+				includedLanguages: 'fr,en,es,de,pt',
+				autoDisplay: false
+			}, 'google_translate_element');
+		}
+
+		function setGoogleLanguage(language) {
+			const combo = document.querySelector('.goog-te-combo');
+			if (!combo) {
+				window.setTimeout(() => setGoogleLanguage(language), 100);
+				return;
+			}
+			combo.value = language;
+			combo.dispatchEvent(new Event('change'));
+		}
+
+		document.addEventListener('DOMContentLoaded', () => {
+			const selector = document.getElementById('language-select');
+			if (selector) {
+				selector.addEventListener('change', event => setGoogleLanguage(event.target.value));
+			}
+		});
+	</script>
+	<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+	{% block page_scripts %}{% endblock %}
+</body>
+</html>
